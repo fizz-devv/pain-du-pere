@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-serif-menu: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #F5F0E4;
+  --color-butter: #F6E59C;
+  --color-cocoa: #3E1C0A;
+  --color-sky-soft: #C6DDF0;
+  --color-sky-brand: #4AA7C2;
+  --color-card-warm: #FBF8F1;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F0E4;
+    color: #3E1C0A;
+  }
+
+  body {
+    background-color: #F5F0E4;
+    color: #3E1C0A;
+    font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+.font-menu-serif {
+  font-family: var(--font-newsreader), Georgia, serif;
+}
+
+/* Pure CSS refined sky-blue vichy gingham pattern (subtle nod to @paindupere Horaires story) */
+.vichy-sky {
+  background-color: #FBF8F1;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(198, 221, 240, 0.55) 0 18px,
+      transparent 18px 36px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(198, 221, 240, 0.55) 0 18px,
+      transparent 18px 36px
+    );
+}
+
+/* Signature @paindupere dashed cartouche */
+.pdp-cartouche {
+  border: 2px dashed #3E1C0A;
+}
+
+.pdp-cartouche-light {
+  border: 2px dashed #F6E59C;
+}
